@@ -352,7 +352,7 @@ void grub_free(void *ptr)
 	return;
 }
 
-#define MALLOC_ADDR_START	0x8000000
+#define MALLOC_ADDR_START	0x600000
 #define MALLOC_ADDR_START_LENGTH	0x2000000
 /* This queries for BIOS information.  */
 void
@@ -525,6 +525,7 @@ init_bios_info (void)
   DEBUG_SLEEP
   //printf("\r                        \r");	/* wipe out the messages */
   minimum_mem_hi_in_map = (saved_mem_upper<<10)+0x100000;
+  free_mem_end = minimum_mem_hi_in_map;	/* lowmem: heap ends at top of RAM */
   mbi.mem_upper = saved_mem_upper;
   mbi.mem_lower = saved_mem_lower;
   mbi.mmap_addr = saved_mmap_addr;

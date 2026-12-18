@@ -62,7 +62,7 @@
  *  Reserved memory by grub4dos system kernel
  */
 
-#define SYSTEM_RESERVED_MEMORY	0x2000000
+#define SYSTEM_RESERVED_MEMORY	0x500000
 #define LINUX_TMP_MEMORY	0x2600000
 
 /* unifont start at 24M */

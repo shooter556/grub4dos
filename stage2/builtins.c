@@ -4906,7 +4906,7 @@ static struct builtin builtin_fallback =
 static char command_path[128]="(bd)/BOOT/GRUB/";
 static int command_path_len = 15;
 //#define GRUB_MOD_ADDR (SYSTEM_RESERVED_MEMORY - 0x100000)
-#define GRUB_MOD_ADDR (0xF00000)
+#define GRUB_MOD_ADDR (0x400000)
 #define UTF8_BAT_SIGN 0x54414221BFBBEFULL
 #define LONG_MOD_NAME_FLAG 0xEb
 struct exec_array

@@ -264,10 +264,10 @@ VARIABLE(rd_size)
 			// 0 - 255 for kernel, others for user program
 	 */
 VARIABLE(mem_alloc_array_start)
-	.long	0x800000	/* at 8M */
+	.long	0x5C0000	/* at 5.75M (lowmem) */
 
 VARIABLE(mem_alloc_array_end)
-	.long	0xA00000	/* at 10M */
+	.long	0x600000	/* at 6M (lowmem) */
 
 VARIABLE(page_map_start)
 	.long	0xA00000	/* at 10M */
